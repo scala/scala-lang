@@ -12,5 +12,31 @@ tabLabel: Linux
     {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-x86-64 %}
     <p>Otherwise, on the ARM64 architecture:</p>
     {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-arm64 %}
+    {% assign aptAlt = "Alternatively, on Debian or Ubuntu (x86-64), with APT:" %}
+    {% capture aptDetail %}
+    <div class="wrap-narrow">
+      <p>Debian testing also ships a <code>scala3</code> package built by Debian
+        (<a href="https://tracker.debian.org/pkg/scala3" target="_blank">package tracker</a>).</p>
+      <p>Add the Scala APT repository and install the <code>scala3</code> package by running the following commands in your terminal:</p>
+      {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-apt %}
+    </div>
+    {% endcapture %}
+    {% include alt-details.html
+      id='scala-linux-apt'
+      title=aptAlt
+      detail=aptDetail
+    %}
+    {% assign rpmAlt = "Alternatively, on Fedora, RHEL or its derivatives (x86-64), with DNF:" %}
+    {% capture rpmDetail %}
+    <div class="wrap-narrow">
+      <p>Add the Scala RPM repository and install the <code>scala3</code> package by running the following commands in your terminal:</p>
+      {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-dnf %}
+    </div>
+    {% endcapture %}
+    {% include alt-details.html
+      id='scala-linux-rpm'
+      title=rpmAlt
+      detail=rpmDetail
+    %}
   </div>
 </div>

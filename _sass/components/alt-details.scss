@@ -4,6 +4,11 @@
 
 .alt-details {
 
+    // separate consecutive alternatives, e.g. APT and DNF on the Linux tab
+    & + .alt-details {
+        margin-top: $padding-xsmall;
+    }
+
     .alt-details-control {
         display: none;
     }
