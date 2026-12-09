@@ -1,0 +1,15 @@
+{% assign csSetupLinuxAlt = "Alternatively, if you'd rather use Coursier:" %}
+{% capture csSetupLinuxDetail %}
+<div class="wrap-narrow">
+  <p>Install Scala with <code>cs setup</code>, the Scala installer powered by Coursier, following the on-screen instructions.</p>
+  <p>On the x86-64 architecture:</p>
+  {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-x86-64 %}
+  <p>Otherwise, on the ARM64 architecture:</p>
+  {% include code-snippet.html language='bash' codeSnippet=site.data.setup-scala.linux-arm64 %}
+</div>
+{% endcapture %}
+{% include alt-details.html
+  id=include.id
+  title=csSetupLinuxAlt
+  detail=csSetupLinuxDetail
+%}
