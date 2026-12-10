@@ -2,6 +2,14 @@ linux-x86-64: curl -fL https://github.com/coursier/coursier/releases/latest/down
 linux-arm64: curl -fL https://github.com/coursier/coursier/releases/latest/download/cs-aarch64-pc-linux.gz | gzip -d > cs && chmod +x cs && ./cs setup
 macOS-x86-64: curl -fL https://github.com/coursier/coursier/releases/latest/download/cs-x86_64-apple-darwin.gz | gzip -d > cs && chmod +x cs && (xattr -d com.apple.quarantine cs || true) && ./cs setup
 macOS-arm64: curl -fL https://github.com/coursier/coursier/releases/latest/download/cs-aarch64-apple-darwin.gz | gzip -d > cs && chmod +x cs && (xattr -d com.apple.quarantine cs || true) && ./cs setup
+linux-apt: |-
+  sudo curl -fsSL -o /etc/apt/keyrings/scala.asc https://repo.scala-lang.org/linux-packages/scala.asc
+  sudo curl -fsSL -o /etc/apt/sources.list.d/scala.sources https://repo.scala-lang.org/linux-packages/debian/scala.sources
+  sudo apt update
+  sudo apt install scala3
+linux-dnf: |-
+  sudo curl -fsSL -o /etc/yum.repos.d/scala3.repo https://repo.scala-lang.org/linux-packages/rpm/scala3.repo
+  sudo dnf install scala3
 macOS-brew: brew install scala
 windows-link: https://github.com/coursier/coursier/releases/latest/download/cs-x86_64-pc-win32.zip
 windows-choco: choco install scala
