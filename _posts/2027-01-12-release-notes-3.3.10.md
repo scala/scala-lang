@@ -20,7 +20,7 @@ either binary or source compatibility, by testing over 1300 projects in the
   [#1745](https://github.com/scala/scala3-lts/pull/1745)
 - Warn on dubious negative Long/Float/Double literal syntax
   [#26725](https://github.com/scala/scala3/pull/26725)
-- Improvements to the presentation compiler to dramatically reduce the number of
+- Improvements to the presentation compiler to dramatically reduce the amount of
   memory used when using sourcepath mode with Metals 2
   [#26725](https://github.com/scala/scala3/pull/26725)
 
