@@ -1,0 +1,65 @@
+---
+layout: blog-detail
+post-type: blog
+by: Bill Venners
+title: "No One Knows All of Scala: Sébastien Doeraene's Foreword to Advanced Programming in Scala"
+---
+
+*Advanced Programming in Scala*, the companion to *Programming in Scala* that dives deeply into the advanced aspects of Scala 3, came out in October. Its foreword was written by Sébastien Doeraene, the creator of Scala.js, who has spent thirteen years on the Scala compiler team and sits on the Scala Improvement Process (SIP) committee. In it he gives an insider's view of how Scala evolves: where new features come from, how the SIP committee weighs features it has not used itself, why null safety is built on union types, and why capture checking is the language's boldest next step. We think his message deserves a wider audience than the readers of the book, so we are sharing it here in full.
+
+## Foreword
+
+As developers, we like to think that we are experts in the one or two programming languages that we regularly use.
+After thirteen years on the Scala compiler team, I do not think *anyone* knows everything there is to know about any non-toy language.
+There are a few things I would claim expertise in: the design of libraries with strong backward compatibility guarantees, or the use of abstract type members and path-dependent types to avoid casts in open hierarchies.
+Many more aspects of Scala are a mystery to me: the details of type inference, manipulating `scala.compiletime.ops`, designing a web application or data pipeline, and using effects libraries, to name a few.
+
+Scala contains a number of features not seen in more conventional languages.
+Sometimes, we play catch-up: years after Kotlin was released, we still have not shipped null safety.
+Often, though, we take risks and develop new, bold ideas.
+Some of them fail.
+Others eventually become the blueprint for other languages to follow.
+As a result, there is always some feature in Scala you have never used.
+
+This observation extends to the language designers themselves.
+In the Scala Improvement Process (SIP) committee, we make decisions on new features that we have not used ourselves.
+We can always evaluate whether they are sound and well designed, but will they be *useful*?
+Compiler engineers have a fairly narrow view of how their own language gets used.
+We tend to design features that address problems we see in the compiler codebase, because that is our day-to-day playground.
+The SIP committee offsets this bias with a balanced mix of compiler engineers, teachers, and industry practitioners.
+For features to be generally useful, though, it is important to listen to the broader community of language users.
+We must identify recurring programming patterns in the questions and discussions happening online.
+
+Users also communicate their difficulties and propose ideas of their own.
+Better rules for strict equality with pattern matching, `for` comprehension improvements, multi-source `extension` overloads, and even trailing commas were never on the compiler team's radar.
+Both the struggles and the proposed solutions came from the community.
+These features may not be revolutionary, but they materially improve the "gameplay" of using Scala every day.
+
+Wherever ideas for evolving the language come from, we strive to keep Scala a consistent and tightly knit language.
+Introducing null safety into Scala is a striking example of this mindset.
+Null safety has been solved before, notably in Kotlin and TypeScript.
+As we integrate it into Scala, we want to weave it into the existing core in a principled way.
+This is why null safety builds on union types, instead of being a dedicated feature almost orthogonal to the rest of the type system.
+A unique consequence is that `null` reclaims a place among well-behaved values, rather than being singled out.
+
+Looking further ahead, capture checking is the boldest upcoming evolution.
+As we raise the level of abstraction of our programs, guaranteeing more general properties about program behavior becomes increasingly important.
+Capture checking integrates the notion of capabilities into our type system, in a way that composes and builds on Scala's contextual abstractions.
+It is Scala's next step in shaping the future of programming.
+
+The book you are about to read is a reflection of Scala's design principles.
+You will learn about many features that are unique to Scala, or at least have an unusual flavor in this language.
+Each chapter starts with an exposition of typical design issues, followed by an in-depth explanation of the features that solve them.
+You might never use some of these features.
+Knowing that they exist, though, you will be able to recognize the problems they solve when you encounter them.
+
+Reading this book will not make you a Scala expert—no such person exists.
+Instead, it will give you the context and references you need to reach for the right tool when the situation calls for it.
+
+*Sébastien Doeraene*<br>
+*Lausanne, Switzerland*<br>
+*October 11, 2026*
+
+## Get the book
+
+[*Advanced Programming in Scala*, Sixth Edition](https://www.artima.com/shop/advanced_programming_in_scala_6ed), by Martin Odersky, Lex Spoon, and Bill Venners, is available now from Artima as an eBook and as a paper book. It is the companion to [*Programming in Scala*, Sixth Edition](https://www.artima.com/shop/programming_in_scala_6ed): where *Programming in Scala* teaches the language, *Advanced Programming in Scala* takes you through the features that make Scala 3 distinctive, the problems each one solves, and when to reach for it.
