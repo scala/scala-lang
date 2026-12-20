@@ -5,7 +5,9 @@ by: Bill Venners
 title: "No One Knows All of Scala: Sébastien Doeraene's Foreword to Advanced Programming in Scala"
 ---
 
-*Advanced Programming in Scala*, the companion to *Programming in Scala* that dives deeply into the advanced aspects of Scala 3, came out in October. Its foreword was written by Sébastien Doeraene, the creator of Scala.js, who has spent thirteen years on the Scala compiler team and sits on the Scala Improvement Process (SIP) committee. In it he gives an insider's view of how Scala evolves: where new features come from, how the SIP committee weighs features it has not used itself, why null safety is built on union types, and why capture checking is the language's boldest next step. We think his message deserves a wider audience than the readers of the book, so we are sharing it here in full.
+In October, in time for Scala Days in Berlin, we released the sixth editions of *Programming in Scala* and its companion volume, *Advanced Programming in Scala*, as ebooks. The print editions of both books are now available.
+
+The foreword to *Advanced Programming in Scala* was written by Sébastien Doeraene, the creator of Scala.js and a longtime member of both the Scala compiler team and the Scala Improvement Process (SIP) committee. Sébastien gives us a glimpse into the world of the people who design Scala: the challenges they face, the principles that guide their decisions, and the role the broader Scala community plays in shaping the language’s future. We thought his insights deserved a wider audience, so we are reprinting his foreword here in full.
 
 ## Foreword
 
@@ -29,6 +31,7 @@ Reading this book will not make you a Scala expert—no such person exists. Inst
 *Lausanne, Switzerland*<br>
 *October 11, 2026*
 
-## Get the book
+## About the books
 
-[*Advanced Programming in Scala*, Sixth Edition](https://www.artima.com/shop/advanced_programming_in_scala_6ed), by Martin Odersky, Lex Spoon, and Bill Venners, is available now from Artima as an eBook and as a paper book. It is the companion to [*Programming in Scala*, Sixth Edition](https://www.artima.com/shop/programming_in_scala_6ed): where *Programming in Scala* teaches the language, *Advanced Programming in Scala* takes you through the features that make Scala 3 distinctive, the problems each one solves, and when to reach for it.
+[*Programming in Scala*, Sixth Edition](https://www.artima.com/shop/programming_in_scala_6ed) and [*Advanced Programming in Scala*, Sixth Edition](https://www.artima.com/shop/advanced_programming_in_scala_6ed), by Martin Odersky, Lex Spoon, Bill Venners, and Frank Sommers are both available from Artima in print and ebook formats. The first book provides a thorough grounding in Scala 3; the second explores its more sophisticated features, the design problems they address, and when and how to put them to use.
+
