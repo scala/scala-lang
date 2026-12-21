@@ -14,12 +14,12 @@ in the
 [Scala 3 Open Community Build](https://github.com/VirtusLab/community-build3).
 
 With 3.9.1 we have also backported most of the experimental features introduced
-in Scala 3.10, however these will not be made non experimental within the 3.9.x
+in Scala 3.10, however these will not be made non-experimental within the 3.9.x
 series.
 
 # Notable changes
 
-- **Experimental** Inline Traits & Specialized Traits
+- **Experimental** Inline traits & specialized traits
   [#26156](https://github.com/scala/scala3/pull/26156)
 - Add support for `//> using dep` directives in the REPL (along with trailing
   code) [#26507](https://github.com/scala/scala3/pull/26507)
