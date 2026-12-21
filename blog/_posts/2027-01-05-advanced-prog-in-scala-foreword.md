@@ -5,6 +5,11 @@ by: Bill Venners and Sébastien Doeraene
 title: "How Scala Evolves"
 ---
 
+<div style="float: right; margin: 0 0 1em 1.5em;">
+<img style="width: 185px; margin-right: 10px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/pins6edCover185x240.png" alt="Programming in Scala, Sixth Edition cover">
+<img style="width: 185px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/advPins6edCover185x240.png" alt="Advanced Programming in Scala cover">
+</div>
+
 In October, in time for Scala Days in Berlin, we released the sixth editions of *Programming in Scala* by Martin Odersky, Lex Spoon, Bill Venners, and Frank Sommers, and its companion volume, *Advanced Programming in Scala*, as ebooks. The print editions of both books are now available.
 
 The new foreword to *Advanced Programming in Scala* was written by Sébastien Doeraene, the creator of Scala.js and a longtime member of both the Scala core team and the Scala Improvement Process (SIP) committee. Sébastien gives us a glimpse into the world of the people who design Scala: the challenges they face, the principles that guide their decisions, and the role the broader Scala community plays in shaping the language’s future. We thought his insights deserved a wider audience, so we are reprinting his foreword here in full.
