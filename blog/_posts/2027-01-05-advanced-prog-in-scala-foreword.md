@@ -6,8 +6,8 @@ title: "How Scala Evolves"
 ---
 
 <div style="float: right; margin: 0 0 1em 1.5em;">
-<img style="width: 185px; margin-right: 10px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/pins6edCover185x240.png" alt="Programming in Scala, Sixth Edition cover">
-<img style="width: 185px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/advPins6edCover185x240.png" alt="Advanced Programming in Scala cover">
+<a href="https://www.artima.com/shop/programming_in_scala_6ed"><img style="width: 185px; margin-right: 10px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/pins6edCover185x240.png" alt="Programming in Scala, Sixth Edition cover"></a>
+<a href="https://www.artima.com/shop/advanced_programming_in_scala_6ed"><img style="width: 185px;" src="{{ site.baseurl }}/resources/img/blog/2027-01-05-advanced-prog-in-scala-foreword/advPins6edCover185x240.png" alt="Advanced Programming in Scala cover"></a>
 </div>
 
 In October, in time for Scala Days in Berlin, we released the sixth editions of *Programming in Scala* by Martin Odersky, Lex Spoon, Bill Venners, and Frank Sommers, and its companion volume, *Advanced Programming in Scala*, as ebooks. The print editions of both books are now available.
